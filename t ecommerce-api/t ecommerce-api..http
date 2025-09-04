@@ -1,0 +1,6 @@
+@t_ecommerce_api__HostAddress = http://localhost:5192
+
+GET {{t_ecommerce_api__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
